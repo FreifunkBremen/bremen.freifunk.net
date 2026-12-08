@@ -150,8 +150,7 @@
   "support": {
     "club": {
       "name": "Förderverein Freifunk Bremen e.V.",
-      "url": "https://bremen.freifunk.net/verein/",
-      "email": "vereinsvorstand@lists.bremen.freifunk.net"
+      "url": "https://bremen.freifunk.net/verein/"
     },
     "donations": {
       "bankaccount": {
