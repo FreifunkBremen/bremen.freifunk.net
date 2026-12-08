@@ -23,7 +23,7 @@
     "matrix": "https://matrix.to/#/#ffhb:hackint.org"
   },
   "state": {
-    "nodes": 905,
+    "nodes": 450,
     "description": "Freifunk Bremen in its current form has been founded in the end of 2013. Consisting of mostly young people, the community is still growing and establishing itself in its city.",
     "focus": [
       "infrastructure/backbone",
@@ -31,7 +31,7 @@
       "Social Community Building",
       "Free internet access"
     ],
-    "lastchange": "2019-08-16T19:41:01.081Z"
+    "lastchange": "2026-12-08T20:50:00Z"
   },
   "timeline": [
     {
