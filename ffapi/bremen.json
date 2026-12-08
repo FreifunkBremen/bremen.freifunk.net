@@ -101,10 +101,46 @@
       "url": "https://bremen.freifunk.net/blog/2015/12/30/v2015-1-2-bremen3-wird-stable.html"
     },
     {
+      "description": "Gründung des Förderverein Freifunk Bremen e.V.",
+      "timestamp": "2016-09-23",
+      "category": "organization",
+      "url": "https://bremen.freifunk.net/blog/2016/09/23/heute-vereinsgr%C3%BCndungstreffen.html"
+    },
+    {
+      "description": "new website",
+      "timestamp": "2017-03-11",
+      "category": "technical",
+      "url": "https://bremen.freifunk.net/blog/2017/03/11/neue-webseite.html"
+    },
+    {
+      "description": "700 nodes online",
+      "timestamp": "2017-04-06",
+      "category": "milestone",
+      "url": "https://bremen.freifunk.net/blog/2017/04/06/700-knoten.html"
+    },
+    {
       "description": "Endlich eine neue Stable-Version",
       "timestamp": "2019-08-08",
       "category": "technical",
       "url": "https://bremen.freifunk.net/blog/2019/08/08/neue-stable-version.html"
+    },
+    {
+      "description": "switch from IBSS to 11s",
+      "timestamp": "2020-03-05",
+      "category": "technical",
+      "url": "https://bremen.freifunk.net/blog/2020/02/25/warnung-umstellung-11s.html"
+    },
+    {
+      "description": "first Friday meeting via video conference",
+      "timestamp": "2020-03-20",
+      "category": "other",
+      "url": "https://bremen.freifunk.net/blog/2020/03/20/online-treffen.html"
+    },
+    {
+      "description": "switch from B.A.T.M.A.N v13 to v15",
+      "timestamp": "2022-07-01",
+      "category": "technical",
+      "url": "https://bremen.freifunk.net/blog/2022/06/20/umstellung-auf-batman-v15.html"
     }
   ],
   "feeds": [
