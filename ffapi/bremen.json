@@ -37,61 +37,73 @@
     {
       "description": "Birth",
       "timestamp": "2013-12-10",
+      "category": "lifecycle",
       "url": "https://wiki.bremen.freifunk.net/Treffen/2013_12_20"
     },
     {
       "description": "new Website",
       "timestamp": "2014-02-13",
+      "category": "technical",
       "url": "https://bremen.freifunk.net/blog/2014/02/13/neue-webseite.html"
     },
     {
       "description": "first testing version of firmware",
       "timestamp": "2014-03-24",
+      "category": "technical",
       "url": "https://bremen.freifunk.net/blog/2014/03/24/testing-firmware.html"
     },
     {
       "description": "new node map \"Meshviewer\"",
       "timestamp": "2015-05-16",
+      "category": "technical",
       "url": "https://bremen.freifunk.net/blog/2015/05/16/neue-karte.html"
     },
     {
       "description": "first stable version of firmware 2014.4+bremen0",
       "timestamp": "2015-06-28",
+      "category": "technical",
       "url": "https://bremen.freifunk.net/blog/2015/06/28/erste-stabile-firmware.html"
     },
     {
       "description": "Freifunk Bremen goes Breminale",
       "timestamp": "2015-07-15",
+      "category": "outreach",
       "url": "https://bremen.freifunk.net/blog/2015/07/29/breminale-r%C3%BCckblick.html"
     },
     {
       "description": "new stable firmware 2015.1.2+bremen1",
       "timestamp": "2015-08-07",
+      "category": "technical",
       "url": "https://wiki.bremen.freifunk.net/Firmware/Changelog#freifunk-bremen-versionen_2015-1-1-bremen1"
     },
     {
       "description": "new stable firmware 2015.1.2+bremen2",
       "timestamp": "2015-11-08",
+      "category": "technical",
       "url": "https://wiki.bremen.freifunk.net/Firmware/Changelog#freifunk-bremen-versionen_2015-1-2-bremen2"
     },
     {
       "description": "new status page for gateways",
       "timestamp": "2015-11-19",
+      "category": "technical",
       "url": "https://bremen.freifunk.net/blog/2015/11/19/statusseite.html"
     },
     {
       "description": "fundraising concert for refugees successful",
       "timestamp": "2015-12-12",
+      "category": "outreach",
       "url": "https://bremen.freifunk.net/blog/2015/12/12/grossartiger-erfolg-der-spendenkampagne.html"
     },
     {
       "description": "new stable firmware 2015.1.2+bremen3",
       "timestamp": "2015-12-30",
+      "category": "technical",
       "url": "https://bremen.freifunk.net/blog/2015/12/30/v2015-1-2-bremen3-wird-stable.html"
     },
     {
       "description": "Endlich eine neue Stable-Version",
       "timestamp": "2019-08-08",
+      "category": "technical",
       "url": "https://bremen.freifunk.net/blog/2019/08/08/neue-stable-version.html"
     }
   ],
@@ -200,5 +212,5 @@
       "vpnnational"
     ]
   },
-  "api": "0.5.3"
+  "api": "0.5.4"
 }
