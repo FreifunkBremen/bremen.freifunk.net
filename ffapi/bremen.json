@@ -119,6 +119,12 @@
       "url": "https://bremen.freifunk.net/blog/2017/04/06/700-knoten.html"
     },
     {
+      "description": "Freifunk am Güterbahnhof: erstes großflächig vermeshtes Gebiet in Bremen – mehrere Ateliers und Eigentümer, zentral per Richtfunk angebunden, Mesh zu weiteren Häusern",
+      "timestamp": "2018-10-09",
+      "category": "milestone",
+      "url": "https://bremen.freifunk.net/blog/2018/10/09/gueterbahnhof.html"
+    },
+    {
       "description": "Endlich eine neue Stable-Version",
       "timestamp": "2019-08-08",
       "category": "technical",
@@ -135,6 +141,11 @@
       "timestamp": "2020-03-20",
       "category": "other",
       "url": "https://bremen.freifunk.net/blog/2020/03/20/online-treffen.html"
+    },
+    {
+      "description": "Freifunk versorgt Clubs und Musikspielstätten mit Internet, damit sie am Streaming-Förderprogramm von Arte teilnehmen können – die nötigen Bandbreiten konnten bereitgestellt werden",
+      "timestamp": "2020-04-01",
+      "category": "outreach"
     },
     {
       "description": "switch from B.A.T.M.A.N v13 to v15",
